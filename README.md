@@ -22,30 +22,37 @@
 
 ## 🛠️ TECHNICAL SKILLS
 
+
 ### 🧪 Software Testing
-![Manual Testing](https://img.shields.io/badge/Manual_Testing-2E8B57?style=for-the-badge)
-![Functional Testing](https://img.shields.io/badge/Functional_Testing-4682B4?style=for-the-badge)
-![Regression Testing](https://img.shields.io/badge/Regression_Testing-8A2BE2?style=for-the-badge)
-![Smoke Testing](https://img.shields.io/badge/Smoke_Testing-FF8C00?style=for-the-badge)
-![STLC](https://img.shields.io/badge/STLC-008B8B?style=for-the-badge)
-![Bug Reporting](https://img.shields.io/badge/Bug_Reporting-DC143C?style=for-the-badge)
+
+[![Manual Testing](https://img.shields.io/badge/Manual_Testing-2E8B57?style=for-the-badge)](https://www.geeksforgeeks.org/software-testing/manual-testing/)
+[![Functional Testing](https://img.shields.io/badge/Functional_Testing-4682B4?style=for-the-badge)](https://www.geeksforgeeks.org/software-testing/functional-testing/)
+[![Regression Testing](https://img.shields.io/badge/Regression_Testing-8A2BE2?style=for-the-badge)](https://www.geeksforgeeks.org/software-testing/regression-testing/)
+
+[![Smoke Testing](https://img.shields.io/badge/Smoke_Testing-FF8C00?style=for-the-badge)](https://www.geeksforgeeks.org/software-testing/smoke-testing/)
+[![STLC](https://img.shields.io/badge/STLC-008B8B?style=for-the-badge)](https://www.geeksforgeeks.org/software-testing/software-testing-life-cycle-stlc/)
+[![Bug Reporting](https://img.shields.io/badge/Bug_Reporting-DC143C?style=for-the-badge)](https://www.atlassian.com/agile/software-development/bug-tracking)
+
 
 ### 💻 Programming & Database
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+
 
 ### 🔧 Tools & Technologies
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+[![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)](https://www.selenium.dev/)
+[![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)](https://www.eclipse.org/)
+[![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://www.postman.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
+
 
 ---
 
 ## 📂 MY PROJECTS
 
 🔹 **OpenCart – E-commerce Manual Testing**
-
+  [project link]
 - Application: OpenCart Demo
 - Testing Type: Manual Testing
 - Modules: Login, Registration, Search, Wishlist and Shopping Cart
@@ -78,7 +85,7 @@
 
 ## 🤝 LET'S CONNECT
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/priya-wandhe-13a961313)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/priyawandhe)
 
 📩 Email: priyawandhe555@gmail.com
