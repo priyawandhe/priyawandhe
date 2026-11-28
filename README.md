@@ -79,9 +79,9 @@
 ## 🤝 LET'S CONNECT
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](YOUR_GITHUB_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/priyawandhe)
 
-📩 Email: YOUR_EMAIL
+📩 Email: priyawandhe555@gmail.com
 
 ---
 
